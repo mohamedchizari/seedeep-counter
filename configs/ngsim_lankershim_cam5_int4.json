@@ -1,0 +1,133 @@
+{
+ "_note": "NGSIM Lankershim Boulevard camera 5, 640x480, intersection 4 (Valley Heart Dr / James Stewart Ave), 16 Jun 2005, the archive's file lankershim-camera5-0830am-0845am.avi (it runs past 15 minutes). North is on the image left: a first reading with north on the right swapped northbound and southbound. The east leg (the top cross street) lies on the road vehicles use, and the south leg starts below it.",
+ "road": [
+  [
+   0,
+   380
+  ],
+  [
+   440,
+   200
+  ],
+  [
+   640,
+   140
+  ],
+  [
+   640,
+   340
+  ],
+  [
+   440,
+   480
+  ],
+  [
+   0,
+   480
+  ]
+ ],
+ "box": [
+  [
+   440,
+   150
+  ],
+  [
+   560,
+   145
+  ],
+  [
+   548,
+   345
+  ],
+  [
+   430,
+   392
+  ],
+  [
+   430,
+   250
+  ]
+ ],
+ "legs": {
+  "N": [
+   [
+    280,
+    252
+   ],
+   [
+    432,
+    212
+   ],
+   [
+    432,
+    392
+   ],
+   [
+    280,
+    402
+   ]
+  ],
+  "S": [
+   [
+    575,
+    162
+   ],
+   [
+    640,
+    155
+   ],
+   [
+    640,
+    345
+   ],
+   [
+    550,
+    345
+   ]
+  ],
+  "E": [
+   [
+    520,
+    15
+   ],
+   [
+    640,
+    5
+   ],
+   [
+    640,
+    150
+   ],
+   [
+    560,
+    150
+   ]
+  ],
+  "W": [
+   [
+    318,
+    402
+   ],
+   [
+    430,
+    392
+   ],
+   [
+    430,
+    480
+   ],
+   [
+    300,
+    480
+   ]
+  ]
+ },
+ "occluders": [],
+ "min_area": 50,
+ "max_area": 3500,
+ "var_threshold": 25,
+ "history": 300,
+ "warmup_s": 20,
+ "max_gap_frames": 12,
+ "min_hits": 4
+}

@@ -1,0 +1,11 @@
+# The turning-movement count scripts (TMC.md). Python 3.12 or later (numpy 2.5.5 requires it);
+# tried with Python 3.14 on macOS, Apple silicon, only.
+rfdetr==1.13.2
+trackers==2.7.1
+supervision==0.33.4
+torch==2.15.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+# optional, for tmc.xlsx:
+# openpyxl

@@ -1,0 +1,32 @@
+{
+ "_note": "Lankershim Blvd intersection 2 (Universal Hollywood Dr / Campo de Cahuenga Way), zones from Figure 4 of the NGSIM Lankershim data analysis report (Cambridge Systematics), morning period: west leg Campo de Cahuenga 111 in / 211 out; east leg Universal Hollywood Dr 103 in / 203 out; south of intersection 2: 101 and 102 in (from the south and the freeway off-ramp at intersection 1), 201 and 202 out; every other zone lies north.",
+ "legs": {
+  "W": {
+   "in": [
+    "111"
+   ],
+   "out": [
+    "211"
+   ]
+  },
+  "E": {
+   "in": [
+    "103"
+   ],
+   "out": [
+    "203"
+   ]
+  },
+  "S": {
+   "in": [
+    "101",
+    "102"
+   ],
+   "out": [
+    "201",
+    "202"
+   ]
+  }
+ },
+ "else": "N"
+}

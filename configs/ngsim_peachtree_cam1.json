@@ -1,0 +1,179 @@
+{
+ "_note": "NGSIM Peachtree Street camera 1, 640x480, intersection 1 (Peachtree St and 10th St NE). Camera on 1100 Peachtree looking south: image top = south leg, bottom = north leg, left = east leg, right = west leg. Polygons drawn on frame 600 (t = 60 s) of peachtree-camera1-1245pm-0100pm.avi.",
+ "road": [
+  [
+   0,
+   232
+  ],
+  [
+   270,
+   228
+  ],
+  [
+   275,
+   0
+  ],
+  [
+   390,
+   0
+  ],
+  [
+   415,
+   215
+  ],
+  [
+   640,
+   225
+  ],
+  [
+   640,
+   300
+  ],
+  [
+   430,
+   302
+  ],
+  [
+   430,
+   480
+  ],
+  [
+   280,
+   480
+  ],
+  [
+   275,
+   310
+  ],
+  [
+   0,
+   312
+  ]
+ ],
+ "box": [
+  [
+   272,
+   228
+  ],
+  [
+   415,
+   228
+  ],
+  [
+   425,
+   305
+  ],
+  [
+   275,
+   308
+  ]
+ ],
+ "legs": {
+  "S": [
+   [
+    278,
+    60
+   ],
+   [
+    372,
+    60
+   ],
+   [
+    388,
+    226
+   ],
+   [
+    274,
+    226
+   ]
+  ],
+  "N": [
+   [
+    278,
+    312
+   ],
+   [
+    426,
+    308
+   ],
+   [
+    432,
+    470
+   ],
+   [
+    282,
+    470
+   ]
+  ],
+  "E": [
+   [
+    40,
+    238
+   ],
+   [
+    270,
+    232
+   ],
+   [
+    272,
+    306
+   ],
+   [
+    40,
+    310
+   ]
+  ],
+  "W": [
+   [
+    420,
+    230
+   ],
+   [
+    630,
+    228
+   ],
+   [
+    630,
+    298
+   ],
+   [
+    428,
+    302
+   ]
+  ]
+ },
+ "min_area": 50,
+ "max_area": 3500,
+ "var_threshold": 25,
+ "history": 300,
+ "warmup_s": 20,
+ "max_gap_frames": 12,
+ "min_hits": 4,
+ "occluders": [
+  {
+   "poly": [
+    [
+     385,
+     280
+    ],
+    [
+     430,
+     280
+    ],
+    [
+     430,
+     322
+    ],
+    [
+     385,
+     322
+    ]
+   ],
+   "from": [
+    "N"
+   ],
+   "exit": "W",
+   "_note": "tree canopy over the box's lower-right corner: southbound right-turners are lost here (found by drawing where single-leg tracks end, eval/diag_leg.py)"
+  }
+ ]
+}

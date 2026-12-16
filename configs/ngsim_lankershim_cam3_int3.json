@@ -1,0 +1,137 @@
+{
+ "_note": "NGSIM Lankershim Boulevard camera 3, 640x480, intersection 3 (Main St / MTA driveway), 16 Jun 2005, the archive's file lankershim-camera3-0830am-0845am.avi (it runs past 15 minutes). The held-out site in TMC.md. North set from the map before any count: the camera stands south-east of the intersection, Lankershim runs across the image, the parking lot at the top is the Metro lot on the west side, so the top is the west leg (MTA driveway), the bottom the east leg (Main St), the right end of Lankershim the north leg and the left end the south leg. Polygons drawn on frame 600 (t = 60 s) before the detector run, then checked with eval/det_heatmap.py before any count: the east leg was moved left onto the path vehicles use (x 95 to 238).",
+ "road": [
+  [
+   0,
+   95
+  ],
+  [
+   640,
+   95
+  ],
+  [
+   640,
+   345
+  ],
+  [
+   335,
+   345
+  ],
+  [
+   335,
+   430
+  ],
+  [
+   210,
+   430
+  ],
+  [
+   210,
+   345
+  ],
+  [
+   0,
+   345
+  ]
+ ],
+ "box": [
+  [
+   240,
+   95
+  ],
+  [
+   348,
+   95
+  ],
+  [
+   348,
+   342
+  ],
+  [
+   240,
+   342
+  ]
+ ],
+ "legs": {
+  "S": [
+   [
+    50,
+    95
+   ],
+   [
+    238,
+    95
+   ],
+   [
+    238,
+    342
+   ],
+   [
+    50,
+    342
+   ]
+  ],
+  "N": [
+   [
+    350,
+    95
+   ],
+   [
+    630,
+    95
+   ],
+   [
+    630,
+    342
+   ],
+   [
+    350,
+    342
+   ]
+  ],
+  "W": [
+   [
+    265,
+    35
+   ],
+   [
+    350,
+    35
+   ],
+   [
+    350,
+    93
+   ],
+   [
+    265,
+    93
+   ]
+  ],
+  "E": [
+   [
+    95,
+    344
+   ],
+   [
+    238,
+    344
+   ],
+   [
+    238,
+    415
+   ],
+   [
+    95,
+    415
+   ]
+  ]
+ },
+ "occluders": [],
+ "min_area": 60,
+ "max_area": 5000,
+ "var_threshold": 25,
+ "history": 300,
+ "warmup_s": 20,
+ "max_gap_frames": 12,
+ "min_hits": 4
+}

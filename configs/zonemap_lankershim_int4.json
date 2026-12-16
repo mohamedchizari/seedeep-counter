@@ -1,0 +1,30 @@
+{
+ "_note": "Lankershim Blvd intersection 4 (Valley Heart Dr / James Stewart Ave), zones from Figure 4 of the NGSIM Lankershim data analysis report (Cambridge Systematics), morning period. North leg 108 in / 208 out; west (Valley Heart Dr) 109 / 209; east (James Stewart Ave) 107 / 207; all other zones lie south.",
+ "legs": {
+  "N": {
+   "in": [
+    "108"
+   ],
+   "out": [
+    "208"
+   ]
+  },
+  "W": {
+   "in": [
+    "109"
+   ],
+   "out": [
+    "209"
+   ]
+  },
+  "E": {
+   "in": [
+    "107"
+   ],
+   "out": [
+    "207"
+   ]
+  }
+ },
+ "else": "S"
+}

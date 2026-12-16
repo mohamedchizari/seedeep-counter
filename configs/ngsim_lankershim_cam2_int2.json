@@ -1,0 +1,137 @@
+{
+ "_note": "NGSIM Lankershim Boulevard camera 2, 640x480, intersection 2 (Universal Hollywood Dr / Campo de Cahuenga Way), 16 Jun 2005, the archive's file lankershim-camera2-0830am-0845am.avi (it runs past 15 minutes). North set from the map before any count: the strip of glass at the image bottom is the camera's own building, which stands south-east of intersection 2, so the image bottom is south-east and Lankershim (SSW-NNE) runs left (south leg, towards intersection 1) to right (north leg); the top cross street is Campo de Cahuenga (west leg), the bottom one Universal Hollywood Dr (east leg). Polygons drawn on frame 600 (t = 60 s) before the detector run, then checked with eval/det_heatmap.py before any count: the south leg was widened up to y 105 to take its upper lanes.",
+ "road": [
+  [
+   0,
+   160
+  ],
+  [
+   640,
+   95
+  ],
+  [
+   640,
+   210
+  ],
+  [
+   350,
+   290
+  ],
+  [
+   345,
+   420
+  ],
+  [
+   180,
+   420
+  ],
+  [
+   0,
+   280
+  ]
+ ],
+ "box": [
+  [
+   155,
+   105
+  ],
+  [
+   368,
+   100
+  ],
+  [
+   368,
+   205
+  ],
+  [
+   338,
+   282
+  ],
+  [
+   165,
+   282
+  ]
+ ],
+ "legs": {
+  "S": [
+   [
+    0,
+    108
+   ],
+   [
+    152,
+    105
+   ],
+   [
+    152,
+    282
+   ],
+   [
+    0,
+    282
+   ]
+  ],
+  "N": [
+   [
+    374,
+    98
+   ],
+   [
+    640,
+    95
+   ],
+   [
+    640,
+    208
+   ],
+   [
+    374,
+    206
+   ]
+  ],
+  "W": [
+   [
+    198,
+    0
+   ],
+   [
+    335,
+    0
+   ],
+   [
+    338,
+    95
+   ],
+   [
+    205,
+    98
+   ]
+  ],
+  "E": [
+   [
+    175,
+    292
+   ],
+   [
+    345,
+    290
+   ],
+   [
+    345,
+    410
+   ],
+   [
+    180,
+    410
+   ]
+  ]
+ },
+ "occluders": [],
+ "max_gap_frames": 12,
+ "min_hits": 4,
+ "min_area": 80,
+ "max_area": 5000,
+ "var_threshold": 25,
+ "history": 300,
+ "warmup_s": 20
+}

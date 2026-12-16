@@ -1,0 +1,38 @@
+{
+ "_note": "Lankershim Blvd intersection 3 (Main St / MTA driveway), zones from Figure 4 of the NGSIM Lankershim data analysis report (Cambridge Systematics), morning period: east leg Main St 105 in / 205 out; west leg MTA driveway 110 in / 210 out; south of intersection 3: 101, 102, 103, 104, 111 in and 201, 202, 203, 204, 211 out; every other zone lies north. Fixed before the held-out run.",
+ "legs": {
+  "E": {
+   "in": [
+    "105"
+   ],
+   "out": [
+    "205"
+   ]
+  },
+  "W": {
+   "in": [
+    "110"
+   ],
+   "out": [
+    "210"
+   ]
+  },
+  "S": {
+   "in": [
+    "101",
+    "102",
+    "103",
+    "104",
+    "111"
+   ],
+   "out": [
+    "201",
+    "202",
+    "203",
+    "204",
+    "211"
+   ]
+  }
+ },
+ "else": "N"
+}
